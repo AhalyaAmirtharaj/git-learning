@@ -1,3 +1,7 @@
 Hello git 
 Learning Git Deeply 
+<<<<<<< HEAD
 i am modifying with feature by main 
+=======
+
+>>>>>>> feature
